@@ -33,9 +33,6 @@ I'm a **Senior Software Engineer** with **10+ years of experience** designing, b
 I specialize in backend development, RESTful APIs, software architecture, and scalable, cloud-ready applications. I enjoy solving complex engineering problems through clean architecture, modern engineering practices, and AI-assisted development workflows.
 
 Throughout my career, I've collaborated with startups, businesses, and distributed teams to build reliable software that delivers long-term business value.
-
-I'm currently looking for **remote full-time opportunities**, **contract roles**, and **freelance projects** where I can contribute to building modern .NET and AI-powered applications.
-
 ---
 
 ## 🛠 Expertise & Tech Stack
