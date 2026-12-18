@@ -1,99 +1,106 @@
-<!-- Professional Banner -->
+<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0a0a0a&height=180&section=header&text=Md.%20Saddam%20Hossain&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Header"/>
+  <img src="./banner.png" alt="Md. Saddam Hossain – Senior Software Engineer & Architect | Ideas to production, built with .NET & AI" width="100%"/>
 </p>
 
-<h3 align="center">Senior Software Engineer • .NET • Backend Engineering • Software Architecture</h3>
+<h3 align="center">I help founders turn ideas into reliable, production-ready products, and I own them end to end.</h3>
 
 <p align="center">
-Designing and building scalable, maintainable, and high-performance software solutions with the Microsoft .NET platform.
-</p>
-
-<p align="center">
-🌍 Open to Remote Opportunities • Full-Time • Contract • Freelance
+  <b>12+ years</b> &nbsp;·&nbsp; <b>150+ projects delivered</b> &nbsp;·&nbsp; <b>30+ countries</b> &nbsp;·&nbsp; <b>30+ repeat clients</b> &nbsp;·&nbsp; <b>130+ public 5-star reviews</b>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/saddamhossaindotnet/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.saddamhossain.net">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=m-saddamhossain&color=ff69b4&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/saddamhossain?label=Followers&style=for-the-badge&color=blue" alt="GitHub Followers"/>
+  <a href="https://www.saddamhossain.net"><img src="https://img.shields.io/badge/Website-saddamhossain.net-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://www.linkedin.com/in/saddamhossaindotnet/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:saddamhossaindotnet@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
 
-# About Me
+## About
 
-I'm a **Senior Software Engineer** with **10+ years of experience** designing, building, and maintaining enterprise-grade applications using the Microsoft .NET platform.
+Founders don't need another pair of hands. They need a senior engineer they can trust with the whole product: someone who asks the right questions, makes sound architecture decisions, ships, and stays accountable after launch.
 
-I specialize in backend development, RESTful APIs, software architecture, and scalable, cloud-ready applications. I enjoy solving complex engineering problems through clean architecture, modern engineering practices, and AI-assisted development workflows.
+That is how I work. For **12+ years** I have designed, built and run .NET systems for startups and established businesses, working remotely with companies in **Germany, Switzerland, Saudi Arabia, the United States and Australia**. I usually collaborate directly with founders, CEOs and product managers, and I own the work from requirements analysis and architecture through development, deployment and ongoing support.
 
-Throughout my career, I've collaborated with startups, businesses, and distributed teams to build reliable software that delivers long-term business value.
----
-
-## 🛠 Expertise & Tech Stack
-
-I design and develop **production-grade, maintainable, and high-performance applications** following modern software engineering principles.
-
-| Domain | Skills & Technologies |
-|--------|------------------------|
-| **Languages & Frameworks** | C# • .NET 8/9/10 • ASP.NET Core • ASP.NET MVC • Web API |
-| **Software Architecture & Design** | RESTful APIs • Clean Architecture • Layered Architecture • Vertical Slice Architecture • Domain-Driven Design (DDD) • CQRS • Repository Pattern • Mediator Pattern • OOP • SOLID • DRY • KISS • YAGNI • Clean Code |
-| **Databases & ORM** | SQL Server • Entity Framework Core • Dapper • LINQ • Stored Procedures |
-| **Cloud & DevOps** | Microsoft Azure • Azure DevOps • GitHub Actions • CI/CD |
-| **Testing** | xUnit • Unit Testing • Integration Testing • Architecture Testing (NetArchTest.Rules) • Fluent Assertions • Shouldly • NSubstitute |
-| **Observability & Documentation** | Swagger/OpenAPI • Scalar • API Versioning • Health Checks • Serilog |
-| **Front-End** | Blazor • MudBlazor • Razor Pages • Bootstrap |
-| **AI & Intelligent Systems** | Generative AI • AI Agents • OpenAI Integration • AI-Powered Applications • AI-Assisted Development |
-| **Tools** | Visual Studio • SQL Server Management Studio (SSMS) • Git • Postman • Insomnia • Jira • Trello • Slack • GitHub Copilot • Claude • Codex |
-
-> I focus on creating systems that are **easy to extend, test, and operate at scale**.
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img width="96%"
-       src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saddamhossain&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img width="48%"
-       src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saddamhossain&theme=tokyonight" />
-  <img width="48%"
-       src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saddamhossain&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img width="48%"
-       src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saddamhossain&theme=tokyonight" />
-  <img width="48%"
-       src="https://github-readme-streak-stats.herokuapp.com?user=saddamhossain&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="96%"
-       src="https://github-readme-activity-graph.vercel.app/graph?username=saddamhossain&theme=tokyo-night&custom_title=GitHub%20Activity&area=true" />
-</p>
+**The business problem comes first. The technology serves it.**
 
 ---
 
-## 💬 Let's Connect
+## What I Bring to Your Product
 
-I'm always open to discussing remote opportunities, .NET backend engineering, software architecture, AI-powered applications, and collaboration on impactful projects.
+| | |
+|---|---|
+| **Product Ownership** | I take an idea or an existing system and own the outcome: scope, architecture, delivery and support. No hand-holding needed. |
+| **Architecture That Fits** | The right architecture for your stage, from a simple Layered design to a hybrid of Clean and Vertical Slice Architecture with DDD, so you don't over-engineer early or rebuild later. |
+| **AI That Delivers Value** | Practical AI inside .NET products: RAG, semantic search, AI agents, tool calling and MCP servers, built on Semantic Kernel and Microsoft.Extensions.AI. |
+| **Legacy Modernization** | Stabilize and modernize ASP.NET MVC systems: fix complex bugs and security flaws, tune SQL Server, redesign APIs and migrate to Azure. |
+| **Technical Advisory** | A trusted second opinion on product scope, architecture and build-vs-buy decisions, to reduce cost and speed up time to market. |
+
+---
+
+## Track Record
+
+- **Sole backend engineer** for a Swiss job marketplace, owning the entire .NET backend and working directly with the founder from requirements to deployment.
+- **Led full-stack delivery** of several production systems for a Munich-based company, working directly with the founder and CEO, and established its architecture and coding conventions.
+- **Designed and built a complete internal business application** for an Australian sugar manufacturer, working directly with its Head of IT.
+- **Delivered key features of EasyLife**, Bangladesh's first digital insurance platform, serving **5,000+ users** nationwide, including KYC verification and payment integration.
+- **Built a paperless inventory management system** used by **1,000+ employees** across all branches of a national insurer.
+
+---
+
+## Products I Build and Run
+
+I don't just build products for clients. I launch and operate my own, so I understand what it takes to run a product in production.
+
+| Product | What it does |
+|---|---|
+| **[Visitqo](https://visitqo.online)** | Website analytics platform |
+| **[UtilityPro](https://utilitypro.site/)** | Everyday online tools in one place |
+
+Both are live, serving active users and **10K+ monthly visitors**, with AI built on Semantic Kernel, RAG and MCP.
+
+---
+
+## Technical Skills
+
+| Area | Skills |
+|---|---|
+| **Software Engineering** | System Design • Software Architecture • Layered Architecture • Clean Architecture • Vertical Slice Architecture • CQRS • Domain-Driven Design • Design Patterns • Database Design |
+| **.NET Ecosystem** | C# • .NET 10/11 • ASP.NET Core • Web API • ASP.NET MVC • SQL Server • PostgreSQL • Entity Framework Core • Dapper • LINQ • In-Memory & Distributed Caching • xUnit • NSubstitute • FluentAssertions • Unit, Integration & Architecture Testing • Swagger/OpenAPI • Scalar • API Versioning • Health Checks • Serilog • Blazor • MudBlazor • Razor Pages • .NET MAUI • Blazor Hybrid |
+| **Cloud & DevOps** | Microsoft Azure • Azure App Service • Azure AD B2C • Azure DevOps • GitHub Actions • CI/CD |
+| **AI Engineering** | AI System Architecture • Semantic Kernel • Microsoft Agent Framework • Microsoft.Extensions.AI • LLM Integration (OpenAI, Claude) • RAG Pipelines • Vector Search (pgvector, Qdrant, Pinecone) • AI Agents & Tool Calling • MCP Servers in C# • LLM Evaluation & Guardrails |
+
+---
+
+## What Clients Say
+
+> *"Saddam's contributions not only met but exceeded our expectations."*
+> — CEO, Munich
+
+> *"Super friendly developer. Clean code. Very reliable. I can absolutely recommend Saddam!"*
+> — Client review
+
+---
+
+## How I Work
+
+- **I own the outcome**, not just the assigned task.
+- **I communicate clearly** and raise risks and trade-offs early, before they become expensive.
+- **I write clean, tested, maintainable code** that your team can own long after I'm gone.
+- **I build for today's stage** and leave room to grow tomorrow.
+
+---
+
+<h3 align="center">Have a product in mind?</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/saddamhossaindotnet/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.saddamhossain.net">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-  </a>
+  Send me a short message about what you're building and where you are today.<br/>
+  I'll reply with the right questions and a clear next step.
 </p>
 
 <p align="center">
-  <i>Thanks for visiting my GitHub profile. Feel free to explore my repositories, and don't hesitate to reach out if you'd like to discuss a project, collaboration, or remote opportunity.</i>
+  <a href="mailto:saddamhossaindotnet@gmail.com"><img src="https://img.shields.io/badge/Email-saddamhossaindotnet%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/saddamhossaindotnet/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.saddamhossain.net"><img src="https://img.shields.io/badge/Website-Visit-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
 </p>
