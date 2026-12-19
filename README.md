@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://saddamhossain.net"><img src="https://img.shields.io/badge/Website-saddamhossain.net-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/md-saddam-hossain-5a872b72"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:hello@saddamhossain.net"><img src="https://img.shields.io/badge/Email-Let's%20Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:saddamhossaindotnet@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -38,16 +38,6 @@ That is how I work. For **12+ years** I have designed, built and run .NET system
 | **AI That Delivers Value** | Practical AI inside .NET products: RAG, semantic search, AI agents, tool calling and MCP servers, built on Semantic Kernel and Microsoft.Extensions.AI. |
 | **Legacy Modernization** | Stabilize and modernize ASP.NET MVC systems: fix complex bugs and security flaws, tune SQL Server, redesign APIs and migrate to Azure. |
 | **Technical Advisory** | A trusted second opinion on product scope, architecture and build-vs-buy decisions, to reduce cost and speed up time to market. |
-
----
-
-## Track Record
-
-- **Sole backend engineer for a Swiss job marketplace**: owned the entire .NET backend and delivered a launch-ready MVP in **2 months**, working directly with the founder from requirements to deployment.
-- **Led full-stack delivery of several production systems for a Munich-based company** (sustainability API, logistics, e-commerce), working directly with the founder and CEO, and set the architecture and coding conventions.
-- **Designed and built a complete internal business application for an Australian sugar manufacturer**, working directly with its Head of IT.
-- **Delivered key features of EasyLife**, Bangladesh's first digital insurance platform, serving **5,000+ users** nationwide, including KYC verification and payment integration.
-- **Built a paperless inventory management system** used by **1,000+ employees** across all branches of a national insurer.
 
 ---
 
@@ -93,18 +83,12 @@ Visitqo and UtilityPro serve active users, with **10K+ monthly visitors** combin
 
 ## Technical Skills
 
-<details>
-<summary><b>View the full technical stack</b></summary>
-<br />
-
 | Area | Skills |
 |---|---|
 | **Software Engineering** | System Design · Software Architecture · Layered Architecture · Clean Architecture · Vertical Slice Architecture · CQRS · Domain-Driven Design · Design Patterns · Database Design |
 | **.NET Ecosystem** | C# · .NET 10/11 · ASP.NET Core · Web API · ASP.NET MVC · SQL Server · PostgreSQL · Entity Framework Core · Dapper · LINQ · In-Memory & Distributed Caching · xUnit · NSubstitute · FluentAssertions · Unit, Integration & Architecture Testing · Swagger/OpenAPI · Scalar · API Versioning · Health Checks · Serilog · Blazor · MudBlazor · Razor Pages · .NET MAUI · Blazor Hybrid |
 | **Cloud & DevOps** | Microsoft Azure · Azure App Service · Azure AD B2C · Azure DevOps · GitHub Actions · CI/CD |
 | **AI Engineering** | AI System Architecture · Semantic Kernel · Microsoft Agent Framework · Microsoft.Extensions.AI · LLM Integration (OpenAI, Claude) · RAG Pipelines · Vector Search (pgvector, Qdrant, Pinecone) · AI Agents & Tool Calling · MCP Servers in C# · LLM Evaluation & Guardrails |
-
-</details>
 
 ---
 
@@ -116,7 +100,7 @@ Visitqo and UtilityPro serve active users, with **10K+ monthly visitors** combin
 </p>
 
 <p align="center">
-  <a href="mailto:hello@saddamhossain.net"><img src="https://img.shields.io/badge/Email-hello@saddamhossain.net-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:saddamhossaindotnet@gmail.com"><img src="https://img.shields.io/badge/Email-saddamhossaindotnet@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/md-saddam-hossain-5a872b72"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://saddamhossain.net"><img src="https://img.shields.io/badge/Website-Visit-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
 </p>
